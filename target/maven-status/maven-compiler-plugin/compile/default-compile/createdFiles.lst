@@ -1,0 +1,8 @@
+com\basvuru\service\BasvuruService.class
+com\zumrakocacik\ui\MainView$MainUIServlet.class
+com\basvuru\repository\BasvuruRepository.class
+com\basvurusistemi\db\DBConnection.class
+com\zumrakocacik\ui\MainView.class
+com\zumrakocacik\ui\MainUI.class
+com\basvurusistemi\test\TestConnection.class
+com\basvuru\entity\Basvuru.class

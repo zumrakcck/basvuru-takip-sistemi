@@ -1,0 +1,5 @@
+// Vaadin bileşenlerinin stil tanımlarını içerir
+@import "../valo/valo.scss";
+
+// Valo temasını temel al (zorunlu)
+@include valo;
